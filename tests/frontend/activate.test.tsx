@@ -191,7 +191,7 @@ describe("workspaces panel", () => {
     });
     rendered.renderPanel("workspaces", { active: true });
     const ws = locales.newUi.sidebar.workspaces;
-    fireEvent.click(await screen.findByText(ws.saveCurrent));
+    fireEvent.click(await screen.findByLabelText(ws.saveCurrent));
     const input = await screen.findByPlaceholderText(ws.namePlaceholder);
     fireEvent.change(input, { target: { value: "Prod" } });
     fireEvent.keyDown(input, { key: "Enter" });
